@@ -1,20 +1,13 @@
 ## Electron + Ollama MVP (TypeScript/React/Vite)
 
 로컬 Ollama 서버와 연동하는 최소 기능 데스크톱 앱입니다. 모델 목록 조회, 모델 Pull, 채팅 스트리밍, 임베딩 호출을 제공합니다. 보안 모드(contextIsolation, sandbox)를 유지하며 preload에서만 안전한 IPC 브릿지를 노출합니다.
+<img width="1203" height="644" alt="image" src="https://github.com/user-attachments/assets/b36a36ed-9bda-413d-bff8-fa0757267ceb" />
+
 
 ### 요구 사항
 - Node.js 18+ (권장 LTS)
 - Ollama 설치 및 로컬 서버 실행 (기본 `http://127.0.0.1:11434`)
 - macOS/Windows/Linux 지원
-
-### 환경 변수
-루트에 `.env` 파일을 생성하세요:
-
-```
-OLLAMA_BASE_URL=http://127.0.0.1:11434
-```
-
-미설정 시 기본값 `http://127.0.0.1:11434`가 사용됩니다.
 
 ### 설치 및 실행
 ```
